@@ -1,0 +1,12 @@
+.gradle/
+build/
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+bin/
+*.log
+*_backup/
+*.bak
+*.tmp
